@@ -1,0 +1,28 @@
+name: Living Crossroads checks
+
+on:
+  pull_request:
+    paths:
+      - 'living-crossroads/**'
+      - '.github/workflows/living-crossroads.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: living-crossroads
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: living-crossroads/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - run: npm test
