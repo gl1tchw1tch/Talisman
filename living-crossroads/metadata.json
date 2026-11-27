@@ -1,0 +1,6 @@
+{
+  "name": "The Living Crossroads Grimoire",
+  "description": "Natal Talisman Recommendation, Astrological Election, Archéomètre Correspondence & Vector Construction System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

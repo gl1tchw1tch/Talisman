@@ -1,0 +1,968 @@
+{
+  "zodiacal": {
+    "ARIES": {
+      "sign_name": "Taleh",
+      "sign_value": 44,
+      "ruler": "Mars",
+      "entities": [
+        {
+          "class": "Archangel",
+          "name": "Malkidiel",
+          "value": 135
+        },
+        {
+          "class": "Angel of Sign",
+          "name": "Sharhiel",
+          "value": 546
+        },
+        {
+          "class": "Angel of 1st House",
+          "name": "Ayel",
+          "value": 42
+        },
+        {
+          "class": "Angel of 1st Decanate",
+          "name": "Zazer",
+          "value": 214
+        },
+        {
+          "class": "Angel of 1st Quinance",
+          "name": "Vehuel",
+          "value": 48
+        },
+        {
+          "class": "Angel of 2nd Quinance",
+          "name": "Daniel",
+          "value": 95
+        },
+        {
+          "class": "Angel of 2nd Decanate",
+          "name": "Behahemi",
+          "value": 62
+        },
+        {
+          "class": "Angel of 3rd Quinance",
+          "name": "Hechashiah",
+          "value": 328
+        },
+        {
+          "class": "Angel of 4th Quinance",
+          "name": "Amamiah",
+          "value": 165
+        },
+        {
+          "class": "Angel of 3rd Decanate",
+          "name": "Satander",
+          "value": 323
+        },
+        {
+          "class": "Angel of 5th Quinance",
+          "name": "Nanael",
+          "value": 132
+        },
+        {
+          "class": "Angel of 6th Quinance",
+          "name": "Nithael",
+          "value": 132
+        }
+      ]
+    },
+    "TAURUS": {
+      "sign_name": "Shor",
+      "sign_value": 506,
+      "ruler": "Venus",
+      "entities": [
+        {
+          "class": "Archangel",
+          "name": "Asmodel",
+          "value": 142
+        },
+        {
+          "class": "Angel of Sign",
+          "name": "Araziel",
+          "value": 249
+        },
+        {
+          "class": "Angel of 2nd House",
+          "name": "Toel",
+          "value": 46
+        },
+        {
+          "class": "Angel of 1st Decanate",
+          "name": "Kedamidi",
+          "value": 78
+        },
+        {
+          "class": "Angel of 1st Quinance",
+          "name": "Mebahiah",
+          "value": 62
+        },
+        {
+          "class": "Angel of 2nd Decanate",
+          "name": "Minacharai",
+          "value": 315
+        },
+        {
+          "class": "Angel of 3rd Quinance",
+          "name": "Nemamiah",
+          "value": 145
+        },
+        {
+          "class": "Angel of 4th Quinance",
+          "name": "Yeyalel",
+          "value": 81
+        },
+        {
+          "class": "Angel of 3rd Decanate",
+          "name": "Vakasaganotz",
+          "value": 239
+        }
+      ]
+    },
+    "GEMINI": {
+      "sign_name": "Teomim",
+      "sign_value": 497,
+      "ruler": "Mercury",
+      "entities": [
+        {
+          "class": "Angel of 3rd House",
+          "name": "Giel",
+          "value": 44
+        },
+        {
+          "class": "Angel of 1st Decanate",
+          "name": "Sagarash",
+          "value": 563
+        },
+        {
+          "class": "Angel of 1st Quinance",
+          "name": "Vemibael",
+          "value": 79
+        },
+        {
+          "class": "Angel of 2nd Quinance",
+          "name": "Yehohel",
+          "value": 51
+        },
+        {
+          "class": "Angel of 2nd Decanate",
+          "name": "Shehadani",
+          "value": 369
+        },
+        {
+          "class": "Angel of 3rd Quinance",
+          "name": "Anevel",
+          "value": 157
+        },
+        {
+          "class": "Angel of 4th Quinance",
+          "name": "Mochayel",
+          "value": 89
+        },
+        {
+          "class": "Angel of 3rd Decanate",
+          "name": "Bethon",
+          "value": 468
+        },
+        {
+          "class": "Angel of 5th Quinance",
+          "name": "Damabiah",
+          "value": 61
+        },
+        {
+          "class": "Angel of 6th Quinance",
+          "name": "Menqel",
+          "value": 221
+        }
+      ]
+    },
+    "CANCER": {
+      "sign_name": "Sarton",
+      "sign_value": 319,
+      "ruler": "Moon",
+      "entities": [
+        {
+          "class": "Archangel",
+          "name": "Muriel",
+          "value": 287
+        },
+        {
+          "class": "Angel of Sign",
+          "name": "Pakiel",
+          "value": 141
+        },
+        {
+          "class": "Angel of 4th House",
+          "name": "Kael",
+          "value": 121
+        },
+        {
+          "class": "Angel of 1st Decanate",
+          "name": "Mathravash",
+          "value": 947
+        },
+        {
+          "class": "Angel of 1st Quinance",
+          "name": "Ayoel",
+          "value": 112
+        },
+        {
+          "class": "Angel of 2nd Quinance",
+          "name": "Chabuyah",
+          "value": 31
+        },
+        {
+          "class": "Angel of 2nd Decanate",
+          "name": "Rahadetz",
+          "value": 299
+        },
+        {
+          "class": "Angel of 3rd Quinance",
+          "name": "Rahael",
+          "value": 237
+        },
+        {
+          "class": "Angel of 4th Quinance",
+          "name": "Yebamiah",
+          "value": 67
+        },
+        {
+          "class": "Angel of 5th Quinance",
+          "name": "Hayayel",
+          "value": 56
+        },
+        {
+          "class": "Angel of 6th Quinance",
+          "name": "Mevamiah",
+          "value": 101
+        }
+      ]
+    },
+    "LEO": {
+      "sign_name": "Ari",
+      "sign_value": 216,
+      "ruler": "Sun",
+      "entities": [
+        {
+          "class": "Archangel",
+          "name": "Verkiel",
+          "value": 267
+        },
+        {
+          "class": "Angel of Sign",
+          "name": "Sharatiel",
+          "value": 550
+        },
+        {
+          "class": "Angel of 5th House",
+          "name": "Oel",
+          "value": 107
+        },
+        {
+          "class": "Angel of 1st Decanate",
+          "name": "Losanahar",
+          "value": 351
+        },
+        {
+          "class": "Angel of 1st Quinance",
+          "name": "Vahaviah",
+          "value": 32
+        },
+        {
+          "class": "Angel of 2nd Quinance",
+          "name": "Yelayel",
+          "value": 81
+        },
+        {
+          "class": "Angel of 2nd Decanate",
+          "name": "Zachi",
+          "value": 95
+        },
+        {
+          "class": "Angel of 3rd Quinance",
+          "name": "Sitael",
+          "value": 110
+        },
+        {
+          "class": "Angel of 4th Quinance",
+          "name": "Elemiah",
+          "value": 155
+        },
+        {
+          "class": "Angel of 3rd Decanate",
+          "name": "Sahiber",
+          "value": 277
+        },
+        {
+          "class": "Angel of 5th Quinance",
+          "name": "Mahashiah",
+          "value": 360
+        },
+        {
+          "class": "Angel of 6th Quinance",
+          "name": "Lelahel",
+          "value": 96
+        }
+      ]
+    },
+    "VIRGO": {
+      "sign_name": "Betulah",
+      "sign_value": null,
+      "ruler": "Mercury",
+      "entities": [
+        {
+          "class": "Archangel",
+          "name": "Hamaliel",
+          "value": 116
+        },
+        {
+          "class": "Angel of Sign",
+          "name": "Shelathiel",
+          "value": 771
+        },
+        {
+          "class": "Angel of 6th House",
+          "name": "Veyel",
+          "value": 47
+        },
+        {
+          "class": "Angel of 1st Decanate",
+          "name": "Ananaurah",
+          "value": 313
+        },
+        {
+          "class": "Angel of 2nd Quinance",
+          "name": "Kehethel",
+          "value": 456
+        },
+        {
+          "class": "Angel of 2nd Decanate",
+          "name": "Rayadyah",
+          "value": 230
+        },
+        {
+          "class": "Angel of 3rd Quinance",
+          "name": "Haziel",
+          "value": 53
+        },
+        {
+          "class": "Angel of 3rd Decanate",
+          "name": "Mishpar",
+          "value": 620
+        },
+        {
+          "class": "Angel of 5th Quinance",
+          "name": "Laviah",
+          "value": 52
+        },
+        {
+          "class": "Angel of 6th Quinance",
+          "name": "Hihayah",
+          "value": 95
+        }
+      ]
+    },
+    "LIBRA": {
+      "sign_name": "Moznaim",
+      "sign_value": 148,
+      "ruler": "Venus",
+      "entities": [
+        {
+          "class": "Archangel",
+          "name": "Zuriel",
+          "value": 254
+        },
+        {
+          "class": "Angel of Sign",
+          "name": "Chedeqiel",
+          "value": 153
+        },
+        {
+          "class": "Angel of 7th House",
+          "name": "Yahel",
+          "value": 46
+        },
+        {
+          "class": "Lord of Triplicity Day",
+          "name": "Thergebon",
+          "value": 661
+        },
+        {
+          "class": "Lord of Triplicity Night",
+          "name": "Achodraon",
+          "value": 276
+        },
+        {
+          "class": "Angel of 1st Decanate",
+          "name": "Tarasni",
+          "value": 329
+        },
+        {
+          "class": "Angel of 1st Quinance",
+          "name": "Yezalel",
+          "value": 78
+        },
+        {
+          "class": "Angel of 2nd Quinance",
+          "name": "Mebahel",
+          "value": 78
+        },
+        {
+          "class": "Angel of 2nd Decanate",
+          "name": "Saharnatz",
+          "value": 405
+        },
+        {
+          "class": "Angel of 3rd Quinance",
+          "name": "Hariel",
+          "value": 246
+        },
+        {
+          "class": "Angel of 4th Quinance",
+          "name": "Haqmiah",
+          "value": 160
+        },
+        {
+          "class": "Angel of 3rd Decanate",
+          "name": "Shachdar",
+          "value": 512
+        },
+        {
+          "class": "Angel of 5th Quinance",
+          "name": "Laviah",
+          "value": 52
+        },
+        {
+          "class": "Angel of 6th Quinance",
+          "name": "Kaliel",
+          "value": 91
+        }
+      ]
+    },
+    "SCORPIO": {
+      "sign_name": "Akrab",
+      "sign_value": 372,
+      "ruler": "Mars",
+      "entities": [
+        {
+          "class": "Archangel",
+          "name": "Barkiel",
+          "value": 263
+        },
+        {
+          "class": "Angel of Sign",
+          "name": "Saitzel",
+          "value": 202
+        },
+        {
+          "class": "Angel of 1st Decanate",
+          "name": "Kamotz",
+          "value": 156
+        },
+        {
+          "class": "Angel of 1st Quinance",
+          "name": "Luviah",
+          "value": 57
+        },
+        {
+          "class": "Angel of 2nd Quinance",
+          "name": "Pahaliah",
+          "value": 130
+        },
+        {
+          "class": "Angel of 2nd Decanate",
+          "name": "Nundohar",
+          "value": 325
+        },
+        {
+          "class": "Angel of 3rd Quinance",
+          "name": "Nelakiel",
+          "value": 131
+        },
+        {
+          "class": "Angel of 4th Quinance",
+          "name": "Yeyayel",
+          "value": 61
+        },
+        {
+          "class": "Angel of 3rd Decanate",
+          "name": "Uthrodiel",
+          "value": 657
+        },
+        {
+          "class": "Angel of 5th Quinance",
+          "name": "Melahel",
+          "value": 106
+        },
+        {
+          "class": "Angel of 6th Quinance",
+          "name": "Chahaviah",
+          "value": 34
+        }
+      ]
+    },
+    "SAGITTARIUS": {
+      "sign_name": "Qashat",
+      "sign_value": 800,
+      "ruler": "Jupiter",
+      "entities": [
+        {
+          "class": "Angel of Sign",
+          "name": "Saritiel",
+          "value": 320
+        },
+        {
+          "class": "Lord of Triplicity Day",
+          "name": "Ahoz",
+          "value": 19
+        },
+        {
+          "class": "Lord of Triplicity Night",
+          "name": "Lebarmim",
+          "value": 322
+        },
+        {
+          "class": "Angel of 9th House",
+          "name": "Soyasel",
+          "value": 237
+        },
+        {
+          "class": "Angel of 1st Quinance",
+          "name": "Nithahiah",
+          "value": 470
+        },
+        {
+          "class": "Angel of 2nd Quinance",
+          "name": "Haayah",
+          "value": 22
+        },
+        {
+          "class": "Angel of 2nd Decanate",
+          "name": "Vehrin",
+          "value": 271
+        },
+        {
+          "class": "Angel of 3rd Quinance",
+          "name": "Yerathel",
+          "value": 641
+        },
+        {
+          "class": "Angel of 4th Quinance",
+          "name": "Sahiah",
+          "value": 321
+        },
+        {
+          "class": "Angel of 3rd Decanate",
+          "name": "Aboha",
+          "value": 15
+        },
+        {
+          "class": "Angel of 5th Quinance",
+          "name": "Reyayel",
+          "value": 251
+        },
+        {
+          "class": "Angel of 6th Quinance",
+          "name": "Avamel",
+          "value": 78
+        }
+      ]
+    },
+    "CAPRICORN": {
+      "sign_name": null,
+      "sign_value": null,
+      "ruler": "Saturn",
+      "entities": [
+        {
+          "class": "Angel of Sign",
+          "name": "Sameqiel",
+          "value": 241
+        },
+        {
+          "class": "Lord of Triplicity Day",
+          "name": "Sandali",
+          "value": 224
+        },
+        {
+          "class": "Lord of Triplicity Night",
+          "name": "Aloyar",
+          "value": 247
+        },
+        {
+          "class": "Angel of 1st Decanate",
+          "name": "Misnin",
+          "value": 210
+        },
+        {
+          "class": "Angel of 2nd Quinance",
+          "name": "Veshriah",
+          "value": 521
+        },
+        {
+          "class": "Angel of 2nd Decanate",
+          "name": "Yasyasyah",
+          "value": 155
+        },
+        {
+          "class": "Angel of 3rd Quinance",
+          "name": "Vechaviah",
+          "value": 39
+        },
+        {
+          "class": "Angel of 4th Quinance",
+          "name": "Lehachiah",
+          "value": 58
+        },
+        {
+          "class": "Angel of 3rd Decanate",
+          "name": "Yasgedibarodiel",
+          "value": 340
+        }
+      ]
+    },
+    "AQUARIUS": {
+      "sign_name": "Deli",
+      "sign_value": 44,
+      "ruler": "Saturn",
+      "entities": [
+        {
+          "class": "Archangel",
+          "name": "Kambriel",
+          "value": 304
+        },
+        {
+          "class": "Angel of Sign",
+          "name": "Tzakmiqiel",
+          "value": 291
+        },
+        {
+          "class": "Angel of 11th House",
+          "name": "Ansuel",
+          "value": 148
+        },
+        {
+          "class": "Angel of 1st Decanate",
+          "name": "Saspam",
+          "value": 240
+        },
+        {
+          "class": "Angel of 1st Quinance",
+          "name": "Aniel",
+          "value": 92
+        },
+        {
+          "class": "Angel of 2nd Quinance",
+          "name": "Chamiah",
+          "value": 133
+        },
+        {
+          "class": "Angel of 2nd Decanate",
+          "name": "Abdaron",
+          "value": 263
+        },
+        {
+          "class": "Angel of 3rd Quinance",
+          "name": "Rehael",
+          "value": 306
+        },
+        {
+          "class": "Angel of 4th Quinance",
+          "name": "Yeyazel",
+          "value": 58
+        },
+        {
+          "class": "Angel of 3rd Decanate",
+          "name": "Gerodiel",
+          "value": 254
+        },
+        {
+          "class": "Angel of 5th Quinance",
+          "name": "Hahahel",
+          "value": 46
+        },
+        {
+          "class": "Angel of 6th Quinance",
+          "name": "Michael",
+          "value": 101
+        }
+      ]
+    },
+    "PISCES": {
+      "sign_name": null,
+      "sign_value": null,
+      "ruler": "Jupiter",
+      "entities": [
+        {
+          "class": "Archangel",
+          "name": "Amnitziel",
+          "value": 232
+        },
+        {
+          "class": "Lord of Triplicity Night",
+          "name": "Nathdorinel",
+          "value": 751
+        },
+        {
+          "class": "Angel of 12th House",
+          "name": "Pasiel",
+          "value": 421
+        },
+        {
+          "class": "Angel of 1st Decanate",
+          "name": "Bihelami",
+          "value": 87
+        },
+        {
+          "class": "Angel of 1st Quinance",
+          "name": "Vavaliah",
+          "value": 57
+        },
+        {
+          "class": "Angel of 2nd Quinance",
+          "name": "Yelahiah",
+          "value": 60
+        },
+        {
+          "class": "Angel of 2nd Decanate",
+          "name": "Avron",
+          "value": 263
+        },
+        {
+          "class": "Angel of 3rd Quinance",
+          "name": "Saliah",
+          "value": 106
+        },
+        {
+          "class": "Angel of 4th Quinance",
+          "name": "Ariel",
+          "value": 311
+        },
+        {
+          "class": "Angel of 5th Quinance",
+          "name": "Mihael",
+          "value": 86
+        }
+      ]
+    }
+  },
+  "planetary": {
+    "SATURN": {
+      "name": "Shabbathai",
+      "value": 713,
+      "element": "Earth",
+      "day": "Saturday",
+      "primary_square": "5x5_Mars",
+      "officers_from_book": {
+        "usurper": 130,
+        "guide": 157,
+        "adjuster": 713,
+        "leader": 2139,
+        "regulator": 2852,
+        "gen_gov": 5704,
+        "high_overseer": 895528
+      },
+      "archangel": {
+        "name": "Tzaphqiel",
+        "value": 311
+      },
+      "angel": {
+        "name": "Cassiel",
+        "value": 121
+      },
+      "intelligence": {
+        "name": "Agiel",
+        "value": 45
+      },
+      "spirit": {
+        "name": "Zazel",
+        "value": 45
+      }
+    },
+    "JUPITER": {
+      "name": "Tzedek",
+      "value": 194,
+      "element": "Fire",
+      "day": "Thursday",
+      "primary_square": "5x5_Mars",
+      "officers_from_book": {
+        "usurper": 26,
+        "guide": 54,
+        "adjuster": 194,
+        "leader": 582,
+        "regulator": 776,
+        "gen_gov": 1552,
+        "high_overseer": 83808
+      },
+      "archangel": null,
+      "angel": {
+        "name": "Sachiel",
+        "value": 109
+      },
+      "intelligence": {
+        "name": "Iophiel",
+        "value": 136
+      },
+      "spirit": {
+        "name": "Hismael",
+        "value": 136
+      }
+    },
+    "MARS": {
+      "name": "Madim",
+      "value": 94,
+      "element": "Fire",
+      "day": "Tuesday",
+      "primary_square": "4x4_Jupiter",
+      "officers_from_book": {
+        "usurper": 16,
+        "guide": 31,
+        "adjuster": 752,
+        "leader": 2256,
+        "regulator": 3008,
+        "gen_gov": 6016,
+        "high_overseer": 186496
+      },
+      "archangel": {
+        "name": "Raphael",
+        "value": 311
+      },
+      "angel": {
+        "name": "Michael",
+        "value": 101
+      },
+      "intelligence": {
+        "name": "Nakhiel",
+        "value": 111
+      },
+      "spirit": null
+    },
+    "SUN": {
+      "name": "Shemesh",
+      "value": 640,
+      "element": "Fire",
+      "day": "Sunday",
+      "primary_square": "4x4_Jupiter",
+      "officers_from_book": {
+        "usurper": 152,
+        "guide": 169,
+        "adjuster": 5120,
+        "leader": 15360,
+        "regulator": 20480,
+        "gen_gov": 40960,
+        "high_overseer": 6922240
+      },
+      "archangel": {
+        "name": "Raphael",
+        "value": 311
+      },
+      "angel": {
+        "name": "Michael",
+        "value": 101
+      },
+      "intelligence": {
+        "name": "Nakhiel",
+        "value": 111
+      },
+      "spirit": {
+        "name": "Sorath",
+        "value": 666
+      }
+    },
+    "VENUS": {
+      "name": "Nogah",
+      "value": 64,
+      "element": "Earth",
+      "day": "Friday",
+      "primary_square": "4x4_Jupiter",
+      "officers_from_book": {
+        "usurper": null,
+        "guide": null,
+        "adjuster": 512,
+        "leader": null,
+        "regulator": null,
+        "gen_gov": null,
+        "high_overseer": null
+      },
+      "archangel": {
+        "name": "Haniel",
+        "value": 97
+      },
+      "angel": {
+        "name": "Anael",
+        "value": 82
+      },
+      "intelligence": {
+        "name": "Hagiel",
+        "value": 49
+      },
+      "spirit": {
+        "name": "Kedemel",
+        "value": 175
+      }
+    },
+    "MERCURY": {
+      "name": "Kokab",
+      "value": 48,
+      "element": "Air",
+      "day": "Wednesday",
+      "primary_square": "4x4_Jupiter",
+      "officers_from_book": {
+        "usurper": null,
+        "guide": null,
+        "adjuster": 384,
+        "leader": null,
+        "regulator": null,
+        "gen_gov": null,
+        "high_overseer": null
+      },
+      "archangel": {
+        "name": "Michael",
+        "value": 101
+      },
+      "angel": {
+        "name": "Raphael",
+        "value": 311
+      },
+      "intelligence": {
+        "name": "Tiriel",
+        "value": 260
+      },
+      "spirit": {
+        "name": "Taphthartharath",
+        "value": 2080
+      }
+    },
+    "MOON": {
+      "name": "Levanah",
+      "value": 87,
+      "element": "Water",
+      "day": "Monday",
+      "primary_square": "4x4_Jupiter",
+      "officers_from_book": {
+        "usurper": null,
+        "guide": null,
+        "adjuster": 696,
+        "leader": null,
+        "regulator": null,
+        "gen_gov": null,
+        "high_overseer": null
+      },
+      "archangel": {
+        "name": "Gabriel",
+        "value": 246
+      },
+      "angel": {
+        "name": "Gabriel",
+        "value": 246
+      },
+      "intelligence": {
+        "name": "Malka be-Tarshishim ve-ad be-Ruah Shehakim",
+        "value": 3321
+      },
+      "spirit": {
+        "name": "Chashmodai",
+        "value": 369
+      }
+    }
+  }
+}
